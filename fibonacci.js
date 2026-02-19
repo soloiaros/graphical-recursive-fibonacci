@@ -1,4 +1,4 @@
-export function generateFibonacci(n) {
+export default function generateFibonacci(n) {
   if (!(typeof n === 'number' && n % 1 === 0 && n >= 0)) {
     return undefined;
   }

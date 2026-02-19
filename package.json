@@ -1,8 +1,6 @@
 {
   "name": "graphical-recursive-fibonacci",
   "version": "1.0.0",
-  "description": "",
-  "homepage": "https://github.com/soloiaros/graphical-recursive-fibonacci#readme",
   "bugs": {
     "url": "https://github.com/soloiaros/graphical-recursive-fibonacci/issues"
   },
@@ -12,8 +10,8 @@
   },
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
-  "main": "index.js",
+  "type": "module",
+  "main": "visuals.js",
   "scripts": {
     "test": "jest ."
   },
