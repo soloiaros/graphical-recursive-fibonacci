@@ -15,10 +15,15 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest ."
   },
   "dependencies": {
     "canvas-sketch": "^0.7.7",
     "canvas-sketch-cli": "^1.15.0"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.0",
+    "babel": "^5.8.38",
+    "jest": "^30.2.0"
   }
 }
