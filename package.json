@@ -1,0 +1,24 @@
+{
+  "name": "graphical-recursive-fibonacci",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/soloiaros/graphical-recursive-fibonacci#readme",
+  "bugs": {
+    "url": "https://github.com/soloiaros/graphical-recursive-fibonacci/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soloiaros/graphical-recursive-fibonacci.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "canvas-sketch": "^0.7.7",
+    "canvas-sketch-cli": "^1.15.0"
+  }
+}
