@@ -1,12 +1,12 @@
 {
-  "name": "graphical-recursive-fibonacci",
+  "name": "recursion-visually",
   "version": "1.0.0",
   "bugs": {
-    "url": "https://github.com/soloiaros/graphical-recursive-fibonacci/issues"
+    "url": "https://github.com/soloiaros/recursion-visually/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/soloiaros/graphical-recursive-fibonacci.git"
+    "url": "git+https://github.com/soloiaros/recursion-visually.git"
   },
   "license": "ISC",
   "author": "",
