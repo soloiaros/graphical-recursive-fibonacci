@@ -1,4 +1,4 @@
-import { generateFibonacci } from "../fibonacci.js";
+import generateFibonacci from "../fibonacci.js";
 
 describe('Test function execution', () => {
 
