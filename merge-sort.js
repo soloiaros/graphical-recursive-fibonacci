@@ -10,9 +10,8 @@ export default function mergeSort(array) {
 
   const sortedArray = [];
   let [pointerA, pointerB] = [0, 0]
-  while (true) {
-    if (pointerA >= leftPart.length && pointerB >= rightPart.length) break;
-    else if (pointerA >= leftPart.length) {
+  for (let i = 0; i < array.length; i++) {
+    if (pointerA >= leftPart.length) {
       sortedArray.push(rightPart.at(pointerB));
       pointerB += 1;
     }
