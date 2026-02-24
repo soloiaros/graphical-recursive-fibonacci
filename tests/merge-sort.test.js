@@ -26,4 +26,8 @@ describe('Test the recursive merge function', () => {
     expect(mergeSort(1)).toBeUndefined();
   });
 
+  it('Sorts arrays with repeating values', () => {
+    expect(mergeSort([5, 5, 2, 5, 4, 9])).toStrictEqual([2, 4, 5, 5, 5, 9]);
+  })
+
 })

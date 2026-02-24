@@ -9,13 +9,25 @@ export default function mergeSort(array) {
   if (!leftPart || !rightPart) return undefined;
 
   const sortedArray = [];
+  let [pointerA, pointerB] = [0, 0]
   while (true) {
-    if (leftPart.length === 0 && rightPart.length === 0) break;
-    else if (leftPart.length === 0) sortedArray.unshift(rightPart.pop());
-    else if (rightPart.length === 0) sortedArray.unshift(leftPart.pop());
+    if (pointerA >= leftPart.length && pointerB >= rightPart.length) break;
+    else if (pointerA >= leftPart.length) {
+      sortedArray.push(rightPart.at(pointerB));
+      pointerB += 1;
+    }
+    else if (pointerB >= rightPart.length) {
+      sortedArray.push(leftPart.at(pointerA));
+      pointerA += 1;
+    }
     else {
-      const popped = leftPart.at(-1) > rightPart.at(-1) ? leftPart.pop() : rightPart.pop();
-      sortedArray.unshift(popped)
+      if (leftPart.at(pointerA) < rightPart.at(pointerB)) {
+        sortedArray.push(leftPart.at(pointerA));
+        pointerA += 1;
+      } else {
+        sortedArray.push(rightPart.at(pointerB));
+        pointerB += 1;
+      }
     }
   }
   

@@ -13,7 +13,7 @@
   "type": "module",
   "main": "visuals.js",
   "scripts": {
-    "test": "jest ."
+    "test": "jest"
   },
   "dependencies": {
     "canvas-sketch": "^0.7.7",
